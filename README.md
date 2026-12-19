@@ -42,6 +42,10 @@ hortifruti checkout --window 0            # preview — places nothing
 hortifruti checkout --window 0 --confirm  # places the order
 ```
 
+`delivery windows` and `delivery simulate` treat zero-offset delivery hours
+as Brasília time on any host. JSON `start` and `end` use `-03:00` for those
+hours and preserve any explicit nonzero offset supplied by the store.
+
 Subscriptions are enabled at this store, so `hortifruti subs` works.
 
 ## Price-checking against Zona Sul and Prezunic
