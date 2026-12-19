@@ -21,10 +21,11 @@ import "github.com/voska/vtexkit/store"
 // stays at SearchAuto; and subscriptions are enabled (RNS answers 401 rather
 // than 404), so `hortifruti subs` works.
 //
-// No MinOrder, no Quirks, no Wishlist hashes — no evidence for any of them.
+// No MinOrder or Wishlist hashes.
 var Store = store.Store{
 	Name:        "hortifruti",
 	DisplayName: "Hortifruti",
 	BaseURL:     "https://www.hortifruti.com.br",
 	Account:     "hortifrutibr",
+	Quirks:      store.DeliveryWindowsBRT,
 }
